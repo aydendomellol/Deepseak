@@ -1,0 +1,7 @@
+{
+  "name": "deepseek-vercel-chat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vercel-ready AI chat website using a serverless API route.",
+  "scripts": { "dev": "vercel dev" }
+}
