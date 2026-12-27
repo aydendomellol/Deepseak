@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <title>DeepSeek Chat</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="logo">D</div><span>DeepSeek Chat</span></div>
+      <button class="new-chat" id="newChat">＋ New chat</button>
+      <div class="side-note">YOUR AI WORKSPACE</div>
+      <p class="muted small">A private chat interface connected to the model provider you configure.</p>
+      <div class="side-bottom">Model access depends on your configured provider and account.</div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div><div class="eyebrow">AI ASSISTANT</div><h1>Chat</h1></div>
+        <div class="status"><span class="dot"></span> Website ready</div>
+      </header>
+      <section class="conversation" id="conversation" aria-live="polite">
+        <div class="welcome" id="welcome">
+          <div class="welcome-mark">✦</div>
+          <h2>What can I help you with?</h2>
+          <p>Ask a question, explore an idea, or start building something.</p>
+          <div class="suggestions">
+            <button class="suggestion">Explain a difficult topic simply</button>
+            <button class="suggestion">Help me build a website</button>
+            <button class="suggestion">Write and debug code</button>
+          </div>
+        </div>
+      </section>
+      <form class="composer" id="chatForm">
+        <textarea id="prompt" rows="1" placeholder="Message your AI..." aria-label="Message your AI"></textarea>
+        <div class="composer-bottom">
+          <span class="hint">Enter to send · Shift + Enter for a new line</span>
+          <button class="send" id="send" type="submit" aria-label="Send message">↑</button>
+        </div>
+      </form>
+      <p class="disclaimer">AI responses can be inaccurate. Do not share passwords or sensitive information.</p>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
